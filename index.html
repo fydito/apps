@@ -326,7 +326,11 @@ body.dark .hero-art {
   @media(max-width:600px){.radio-card{grid-column:span 2;min-height:215px}.radio-card iframe{min-height:215px}}
   </style>
   <link href="fydito.png" rel="icon" type="image/png"/>
- </head>
+ <link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<script src="./pwa.js" defer></script>
+<style>.top-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}.install-app{font:inherit;font-size:13px;font-weight:700;padding:10px 12px}.install-app[hidden]{display:none}@media(max-width:570px){.install-app{font-size:12px;padding:8px}.top-actions{gap:5px}}</style>
+</head>
  <body>
   <main class="shell">
    <!-- CABECERA: marca y selector de tema -->
@@ -337,9 +341,9 @@ body.dark .hero-art {
       Fydito
      </span>
     </div>
-    <button aria-label="Cambiar modo claro u oscuro" class="theme" id="theme" title="Cambiar tema">
+    <div class="top-actions"><button class="theme install-app" id="installApp" type="button" hidden>↓ Instalar aplicación</button><button aria-label="Cambiar modo claro u oscuro" class="theme" id="theme" title="Cambiar tema">
      ☾
-    </button>
+    </button></div>
    </header>
    <!-- PORTADA: ilustración de Fydito, clima y frases -->
    <section class="hero">
